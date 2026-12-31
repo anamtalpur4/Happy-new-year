@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe8f0">
+<title>Happy New Year, Jaan-e-Jahan 💗</title>
+<style>
+:root{
+  --pink:#f7b9cc; --pink2:#ffe8f0; --pink3:#fff6f9;
+  --rose:#a94f70; --deep:#71384f; --ink:#59434b;
+  --line:#f2cbd8; --white:#fffdfd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; min-height:100vh; color:var(--ink);
+  font-family:Georgia,"Times New Roman",serif;
+  background:
+    radial-gradient(circle at 12% 8%,rgba(255,255,255,.9) 0 2px,transparent 3px),
+    radial-gradient(circle at 85% 25%,rgba(255,255,255,.8) 0 3px,transparent 4px),
+    linear-gradient(145deg,#fff6f9,#ffe6ef 48%,#fff3f7);
+  background-size:120px 120px,170px 170px,auto;
+  overflow-x:hidden;
+}
+.wrap{width:min(880px,92%);margin:auto;padding:30px 0 60px}
+.hero{text-align:center;padding:12px 10px 26px}
+.eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#b76c86}
+h1{font-size:clamp(2rem,6vw,3.7rem);line-height:1.12;color:var(--rose);margin:12px 0 8px;font-weight:normal}
+.subtitle{font:14px Arial,sans-serif;letter-spacing:1px;color:#a97586}
+.bunny{width:150px;height:155px;margin:0 auto 8px;position:relative;animation:float 3.5s ease-in-out infinite}
+.ear{position:absolute;top:3px;width:36px;height:82px;border-radius:55% 55% 45% 45%;background:#fffdfd;border:2px solid #e9cbd4;z-index:0}
+.ear:after{content:"";position:absolute;inset:10px 9px 12px;background:#f5c2d1;border-radius:50%}
+.ear.left{left:38px;transform:rotate(-13deg)}.ear.right{right:38px;transform:rotate(13deg)}
+.face{position:absolute;left:18px;top:48px;width:114px;height:100px;background:#fffdfd;border:2px solid #e9cbd4;border-radius:48% 48% 45% 45%;z-index:1;box-shadow:0 7px 18px #d98ba533}
+.eye{position:absolute;top:39px;width:6px;height:9px;border-radius:50%;background:#684b54}
+.eye.left{left:34px}.eye.right{right:34px}
+.cheek{position:absolute;top:56px;width:18px;height:9px;border-radius:50%;background:#f5b4c6;opacity:.75}
+.cheek.left{left:15px}.cheek.right{right:15px}
+.nose{position:absolute;left:52px;top:50px;width:9px;height:7px;background:#d989a4;border-radius:50% 50% 60% 60%}
+.mouth{position:absolute;left:52px;top:59px;width:10px;height:7px;border-bottom:1.5px solid #8a6570;border-radius:50%}
+.bow{position:absolute;right:11px;top:63px;width:29px;height:20px;z-index:3;transform:rotate(12deg)}
+.bow:before,.bow:after{content:"";position:absolute;width:16px;height:15px;background:#e995b0;border:1px solid #d77f9d}
+.bow:before{left:0;border-radius:90% 20% 70% 30%;transform:rotate(15deg)}
+.bow:after{right:0;border-radius:20% 90% 30% 70%;transform:rotate(-15deg)}
+.bow i{position:absolute;z-index:2;left:11px;top:5px;width:8px;height:8px;border-radius:50%;background:#c96f8d}
+.hello{display:inline-block;padding:9px 18px;border:1px solid #f1c5d4;border-radius:30px;background:#ffffffa6;color:#a95e7a;font:12px Arial,sans-serif;letter-spacing:1px}
+.paper{
+  position:relative;background:rgba(255,253,253,.91);border:1px solid #f1cfda;
+  border-radius:24px;padding:clamp(22px,5vw,54px);
+  box-shadow:0 18px 50px rgba(166,91,118,.12);
+}
+.paper:before{content:"";position:absolute;inset:9px;border:1px dashed #f2d3dd;border-radius:17px;pointer-events:none}
+.letter{position:relative;z-index:1;font-size:clamp(16px,2vw,18px);line-height:1.95}
+.letter p{margin:0 0 23px}
+.poem{margin:28px auto;padding:19px 12px;text-align:center;color:#a34f70;font-size:clamp(18px,2.7vw,22px);line-height:1.9;font-weight:600}
+.dialogue{color:#a34f70;font-weight:bold;text-align:center;margin:28px 0!important}
+.section-title{text-align:center;color:#a34f70;font-size:clamp(24px,4vw,34px);font-weight:normal;margin:34px 0 20px}
+.miss{text-align:center;color:#b75d7d;font:700 20px Arial,sans-serif;letter-spacing:5px;margin:32px 0 10px}
+.footer-note{text-align:center;font-style:italic;color:#a97586;margin:24px 0 4px}
+.gift-area{text-align:center;margin:34px auto 0}
+.gift-label{font:700 13px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a95e7a;margin-bottom:13px}
+.gift-button{border:0;background:transparent;cursor:pointer;padding:10px 20px;display:inline-flex;flex-direction:column;align-items:center;gap:12px;color:var(--rose);font:600 15px Arial,sans-serif;transition:transform .25s}
+.gift-button:hover{transform:translateY(-5px) scale(1.03)}
+.gift{width:145px;height:112px;position:relative;filter:drop-shadow(0 10px 9px #bd7b9233);animation:giftBob 2.6s ease-in-out infinite}
+.box{position:absolute;bottom:0;left:8px;width:129px;height:78px;background:linear-gradient(120deg,#f5a9c0,#e98eac);border:2px solid #d97d9b;border-radius:7px}
+.lid{position:absolute;left:0;top:20px;width:145px;height:25px;background:linear-gradient(120deg,#ffc8d8,#ee9db6);border:2px solid #d97d9b;border-radius:6px;z-index:2;transform:rotate(-2deg)}
+.ribbon-v{position:absolute;left:61px;top:22px;width:23px;height:86px;background:#fff0f4;z-index:3;border-left:1px solid #e8a5b9;border-right:1px solid #e8a5b9}
+.ribbon-h{position:absolute;left:9px;top:54px;width:127px;height:15px;background:#fff0f4;z-index:3}
+.knot{position:absolute;left:59px;top:2px;width:27px;height:24px;border-radius:50%;background:#fff0f4;border:2px solid #e8a5b9;z-index:4}
+.knot:before,.knot:after{content:"";position:absolute;top:-7px;width:26px;height:20px;border:3px solid #e8a5b9;background:#fff0f4;border-radius:80% 20% 80% 20%;z-index:-1}
+.knot:before{left:-22px;transform:rotate(20deg)}.knot:after{right:-22px;transform:scaleX(-1) rotate(20deg)}
+.gift-button:focus-visible{outline:3px solid #c56f8c;outline-offset:8px;border-radius:15px}
+.surprise{display:none;margin:20px auto 0;padding:22px 16px;max-width:470px;min-height:210px;background:#fff1f5;border:1px solid #efc0d0;border-radius:18px;color:#a34468;box-shadow:0 8px 25px #c77e9722;overflow:hidden}
+.surprise.show{display:block;animation:appear .55s ease}
+.bunny-scene{display:none;min-height:190px;align-items:center;justify-content:center;flex-direction:column;gap:9px}
+.bunny-scene.active{display:flex;animation:appear .5s ease}
+.bunny-line{display:flex;align-items:center;justify-content:center;gap:18px;min-height:125px}
+.chubby{position:relative;width:92px;height:88px;background:#fffdfd;border:2px solid #e8cbd4;border-radius:48% 48% 43% 43%;box-shadow:0 7px 12px #bd809522}
+.chubby:before,.chubby:after{content:"";position:absolute;top:-40px;width:23px;height:53px;background:#fffdfd;border:2px solid #e8cbd4;border-radius:55% 55% 45% 45%;z-index:-1}
+.chubby:before{left:15px;transform:rotate(-12deg)}.chubby:after{right:15px;transform:rotate(12deg)}
+.chubby .eyes:before,.chubby .eyes:after{content:"";position:absolute;top:35px;width:6px;height:8px;background:#624b54;border-radius:50%}
+.chubby .eyes:before{left:27px}.chubby .eyes:after{right:27px}
+.chubby .nose{position:absolute;left:41px;top:48px;width:9px;height:7px;background:#d989a4;border-radius:50%}
+.chubby .cheeks:before,.chubby .cheeks:after{content:"";position:absolute;top:53px;width:17px;height:9px;border-radius:50%;background:#f4b5c7}
+.chubby .cheeks:before{left:10px}.chubby .cheeks:after{right:10px}
+.chubby .belly{position:absolute;left:25px;bottom:-2px;width:42px;height:34px;border-radius:50%;background:#fff5f7}
+.flower{font-size:39px;display:inline-block;transform:rotate(-12deg);margin-left:5px}
+.speech{font:600 17px Arial,sans-serif;color:#a34468;background:white;border:1px solid #f0c7d5;border-radius:18px;padding:9px 16px}
+.scene-caption{font:13px Arial,sans-serif;color:#b16c84}
+.pair .chubby:first-child{transform:rotate(-8deg) translateX(8px)}
+.pair .chubby:last-child{transform:rotate(8deg) translateX(-8px)}
+.pair .chubby{animation: cuddle 1.5s ease-in-out infinite alternate}
+.pair .chubby:last-child{animation-delay:.25s}
+.kiss-heart{font-size:23px;animation:heartPop .9s ease-in-out infinite alternate}
+@keyframes cuddle{from{translate:0 0}to{translate:0 -5px}}
+@keyframes heartPop{from{transform:scale(.8) translateY(3px);opacity:.65}to{transform:scale(1.2) translateY(-4px);opacity:1}}
+.sparkle{position:fixed;pointer-events:none;color:#e99ab4;animation:fall 5s linear infinite;opacity:.7}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-9px) rotate(1deg)}}
+@keyframes giftBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fall{from{transform:translateY(-20px) rotate(0)}to{transform:translateY(105vh) rotate(240deg)}}
+
+.intro-screen{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:22px;background:linear-gradient(145deg,#fff5f8,#fbd9e5);transition:opacity .8s ease,visibility .8s ease}
+.intro-screen.hide{opacity:0;visibility:hidden;pointer-events:none}
+.intro-card{width:min(390px,92vw);padding:30px 22px 27px;text-align:center;background:#fffdfd;border:1px solid #f0c8d5;border-radius:27px;box-shadow:0 20px 55px #b96d872b}
+.intro-open{border:0;border-radius:28px;padding:13px 32px;background:#e99bb4;color:white;font:700 14px Arial,sans-serif;letter-spacing:3px;cursor:pointer;box-shadow:0 6px 15px #d78ba533}
+.intro-open:active{transform:scale(.97)}
+.intro-welcome{display:none;color:#a94f70;font-size:clamp(25px,6vw,35px);margin:16px 0 8px;animation:appear .6s ease}
+.intro-card.started .intro-welcome{display:block}
+.intro-bunny{font-size:66px;line-height:1.3;display:block}
+.intro-hearts{height:0;position:relative}
+.intro-hearts span{position:absolute;left:50%;top:-92px;font-size:23px;opacity:0}
+.intro-card.started .intro-hearts span{animation:heartFly 1.8s ease-out forwards}
+.intro-card.started .intro-hearts span:nth-child(1){--x:-70px;--y:-75px;animation-delay:.05s}
+.intro-card.started .intro-hearts span:nth-child(2){--x:-28px;--y:-110px;animation-delay:.2s}
+.intro-card.started .intro-hearts span:nth-child(3){--x:35px;--y:-95px;animation-delay:.35s}
+.intro-card.started .intro-hearts span:nth-child(4){--x:75px;--y:-65px;animation-delay:.5s}
+.intro-card.started .intro-bunny{animation:bunnyFade 1.2s ease 1.4s forwards}
+.intro-card.started .intro-open{display:none}
+@keyframes heartFly{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1.25)}}
+@keyframes bunnyFade{to{opacity:0;transform:translateY(10px) scale(.75)}}
+
+@media(max-width:520px){.wrap{width:92%;padding-top:18px}.paper{padding:25px 21px}.letter{line-height:1.85}.bunny{transform:scale(.92)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="intro-screen" id="introScreen">
+  <div class="intro-card" id="introCard">
+    <span class="intro-bunny" aria-hidden="true">🐰</span>
+    <button class="intro-open" id="introOpen">OPEN ME</button>
+    <h2 class="intro-welcome">Happy New Year, Jana 💗</h2>
+    <div class="intro-hearts" aria-hidden="true"><span>💗</span><span>💕</span><span>💖</span><span>💗</span></div>
+    <div style="font:12px Arial,sans-serif;color:#b16c84;margin-top:7px">A little surprise is waiting for you…</div>
+  </div>
+</div>
+<div class="wrap" id="mainPage">
+  <header class="hero">
+    <div class="bunny" aria-label="Cute sitting bunny" role="img">
+      <div class="ear left"></div><div class="ear right"></div>
+      <div class="face">
+        <span class="eye left"></span><span class="eye right"></span>
+        <span class="cheek left"></span><span class="cheek right"></span>
+        <span class="nose"></span><span class="mouth"></span>
+      </div>
+      <div class="bow"><i></i></div>
+    </div>
+    <div class="eyebrow">a little something for you</div>
+    <h1>Happy New Year 💗</h1>
+    <div class="subtitle">A tiny page, with a whole lot of love.</div>
+  </header>
+
+  <main class="paper">
+    <article class="letter">
+      <p><strong>Pehle ek chhota sa surprise... 🎀✨</strong></p>
+
+      <p>Kabhi kabhi lagta hai tum koi normal si insaan nahi ho. 🥹💗 Pata nahi kis waqt, kis tarah meri duniya mein aayi aur phir meri favourite feeling ban gayi. Agar tumhein kabhi meri nazron se khud ko dekhne ka mauqa mile na, toh shayad tum khud par hi naaz karne lago. Tumhein dekh kar mere chehre par jo smile aati hai, uski koi wajah nahi hoti. Bas tum hoti ho. 🫶🏻 Aur meri duniya thori si aur khoobsurat ho jaati hai. 🌷✨ Mujhe lagta hai tumhein dekhne ke liye bhi koi special occasion nahi chahiye. Tum hans rahi ho, baatein kar rahi ho, apne kaam mein busy ho ya araam se so rahi ho… meri nazar toh phir bhi tum par hi rukti hai. ❤️👀</p>
+
+      <div class="poem" lang="ur" dir="rtl">مجھے بھیجا تھا دنیا دیکھنے کو<br>میں ایک چہرے کو تکتی رہ گئی 😘</div>
+
+      <p><strong>Ab meri kuch baatein suno... 🤭💕</strong></p>
+
+      <p>Tumhein shayad kabhi ehsaas bhi na ho ke main tumhari kitni chhoti chhoti baatein notice karti hoon. Tumhare chehre ka halka sa badalta hua expression, tumhari aankhon ki udaasi, tumhari khushi, tumhara kisi baat par chup ho jaana… ab toh tumhare chehre ko dekh kar andaza hone lagta hai ke tumhare dimagh mein kya chal raha hai. Kabhi tum kuch kehti bhi nahi aur mujhe pata chal jata hai ke meri Jana ko kya hua hai. Tumhari aadatein, tumhara andaaz, tumhari chhoti chhoti harkatein… pata nahi kab itni yaad ho gayi hain. Aur haan, tumhein lagta hoga main bas tumhein dekhti rehti hoon. Kya karoon? Meri favourite human tum hi toh ho! 😂😘💗</p>
+
+      <p><strong>Aur ab suno, tumne kya kar diya hai mere saath... 🙈❤️</strong></p>
+
+      <p>Tumhara qasoor hi nahi hai ke tum kuch bhi kar lo aur mera ishq tumhare liye kam ho jaye. Ulta, tumhari har chhoti si baat ke saath aur barhta jata hai. Kabhi tumhari aik smile, kabhi tumhara mujhe dekh kar muskurana, kabhi tumhara mere paas aa kar baith jana… aur kabhi bas tumhara hona. Roz lagta hai ke kal se zyada aaj tumse ishq ho gaya hai. Pata nahi tumne mujh par konsa jadoo kar diya hai. Tum meri favourite human ho, aur ye title kisi aur ko milne wala nahi. Samjhi? ❤️😌</p>
+
+      <div class="poem" lang="ur" dir="rtl">کیا تم نے دیکھا نہیں میری آنکھوں میں؟<br>کیا کبھی غور نہیں کیا؟<br>میں جسے چاہتی ہوں، پاگل کر دیتی ہوں۔</div>
+
+      <p class="dialogue">Han Mahnoor,<br>Pagal kar diya hai tumne mujhe! Tumhari aankhon ne. 😘❤️</p>
+
+      <p><strong>Raat ki woh ek baat... 🌙✨</strong></p>
+
+      <p>Aur jab raat ko tum mujhe apni awaaz mein "meri jaan" kehti ho na, sach mein jaan nikal jaati hai. Itni pyaari kyun lagti ho tum? Kabhi socha hai tumne? Tumhara ye kehna mere liye kisi special gift se kam nahi. Dil karta hai woh lamha wahin rok doon aur tumse baar baar sunoon. 🥺💞 Tumhein shayad meri ye harkatein ajeeb lagti hon, lekin ab tumhari har baat par fida hona mera favourite kaam ban chuka hai.</p>
+
+      <p>Tum meri zindagi ka sirf aik hissa nahi ho, tum meri life ho, Jana. 🫂💗 Tumhare saath hansi bhi special lagti hai aur khamoshi bhi. Tumhare saath guzra hua aik ordinary sa din bhi mere liye kisi beautiful memory se kam nahi. 🌸</p>
+
+      <p>Aur meri taraf se tumhare liye aik hi complaint hai: itni pyaari mat laga karo, warna mujhe har roz tumse dobara ishq ho jayega. 😂❤️🦋</p>
+
+      <p><strong>Meri duaein, meri Jana ke liye... 🤲🏻💗</strong></p>
+
+      <p>Allah tumhari zindagi ko hamesha khushiyon se bhar de. Tumhare dil mein jo bhi khwahishein hain, unhein khoobsurat tareeqe se poora kare. Tumhein har qadam par kamyabi mile. Tumhari mehnat kabhi zaya na ho. Tumhein sehat, sukoon, izzat, mohabbat aur bepanah khushiyan naseeb hon.</p>
+
+      <p>Allah tumhein har buri nazar se bachaye, har mushkil se nikaale, tumhare naseeb mein achhe log aur khoobsurat din likhe. Tum kabhi apni qeemat kisi ko samjhane par majboor na ho. Tumhari aankhon mein hamesha chamak rahe aur tumhare chehre par wohi pyaari si smile.</p>
+
+      <p class="dialogue">Bas meri aik dua kabhi qabool na ho… ke tum mujhse jaan chhurane ka socho! 😂❤️ Baqi meri har dua tumhare naam. 🥹❤️</p>
+
+      <h2 class="section-title">Happy New Year, meri jaan e Jahan. 🎆💗</h2>
+      <p class="dialogue">I want a lifetime of beautiful memories with you. 🥰🌷</p>
+
+      <p><strong>Aakhri baat... 💌</strong></p>
+      <div class="poem" lang="ur" dir="rtl">عجیب ظلم کرتی ہیں تمہاری یہ یادیں<br>سوچوں تو بکھر جاؤ، نا سوچوں تو کدھر جاؤں۔ 😔</div>
+      <div class="miss">I MISS YOU, JANA. ❤️🥺🫶🏻</div>
+    </article>
+
+    <section class="gift-area" aria-label="Your gift">
+      <div class="gift-label">A little surprise</div>
+      <button class="gift-button" id="giftButton" aria-expanded="false" aria-controls="surprise">
+        <span class="gift" aria-hidden="true">
+          <span class="box"></span><span class="ribbon-v"></span><span class="ribbon-h"></span><span class="lid"></span><span class="knot"></span>
+        </span>
+        <span>Your Gift</span>
+      </button>
+      <div class="surprise" id="surprise" role="status">
+        <div class="bunny-scene" id="singleBunny">
+          <div class="speech">I LOVE YOU, JANA 💗</div>
+          <div class="bunny-line">
+            <div class="chubby"><i class="eyes"></i><i class="cheeks"></i><i class="nose"></i><i class="belly"></i></div>
+            <span class="flower" aria-label="flower">🌷</span>
+          </div>
+          <div class="scene-caption">A flower, just for you.</div>
+        </div>
+        <div class="bunny-scene" id="bunnyPair">
+          <div class="bunny-line pair">
+            <div class="chubby"><i class="eyes"></i><i class="cheeks"></i><i class="nose"></i><i class="belly"></i></div>
+            <div class="chubby"><i class="eyes"></i><i class="cheeks"></i><i class="nose"></i><i class="belly"></i></div>
+          </div>
+          <div class="kiss-heart">💗 💞 💗</div>
+          <div class="scene-caption">A little hug, and lots of love.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<script>
+const button = document.getElementById('giftButton');
+const surprise = document.getElementById('surprise');
+const singleBunny = document.getElementById('singleBunny');
+const bunnyPair = document.getElementById('bunnyPair');
+let sceneTimer;
+
+button.addEventListener('click', () => {
+  const isOpen = surprise.classList.toggle('show');
+  button.setAttribute('aria-expanded', String(isOpen));
+  if (isOpen) {
+    button.querySelector('.gift').style.animation = 'none';
+    button.querySelector('.gift').style.transform = 'scale(1.06) rotate(-3deg)';
+    singleBunny.classList.add('active');
+    bunnyPair.classList.remove('active');
+    clearTimeout(sceneTimer);
+    sceneTimer = setTimeout(() => {
+      singleBunny.classList.remove('active');
+      bunnyPair.classList.add('active');
+    }, 2800);
+  } else {
+    clearTimeout(sceneTimer);
+    singleBunny.classList.remove('active');
+    bunnyPair.classList.remove('active');
+    button.querySelector('.gift').style.animation = '';
+    button.querySelector('.gift').style.transform = '';
+  }
+});
+
+const introOpen = document.getElementById('introOpen');
+const introCard = document.getElementById('introCard');
+const introScreen = document.getElementById('introScreen');
+introOpen.addEventListener('click', () => {
+  introCard.classList.add('started');
+  setTimeout(() => introScreen.classList.add('hide'), 2850);
+});
+</script>
+</body>
+</html>
